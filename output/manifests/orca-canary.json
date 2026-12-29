@@ -1,18 +1,18 @@
 {
-  "version": "0.2.2",
-  "notes": "Mac 桌面端 5 项底栏与折叠微胶囊、全五端「记错了」改判与固定底部操作栏、Wave A 止痛包与固定每词 5 条双语朗读例句",
-  "pub_date": "2026-12-29T15:09:10Z",
+  "version": "0.3.0",
+  "notes": "v0.3.0 Wave 1 speedup, DeepSeek preset, memory pack, AI story/blitz/FSRS forecast",
+  "pub_date": "2026-12-29T17:29:13Z",
   "target": "orca",
   "channel": "canary",
   "min_client_version": "0.1.0",
-  "version_code": 2002,
+  "version_code": 3000,
   "unsigned": false,
   "artifacts": [
     {
       "platform": "orca",
-      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/vocabflow-orca-0.2.2.tar.gz",
-      "size": 125299,
-      "sha256": "bb176af595a5693c8ea045be63b6c4560c0ec9c2744f9ab82c865b415e7fe98d"
+      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/vocabflow-orca-0.3.0.tar.gz",
+      "size": 126060,
+      "sha256": "d9d7907d5155c83ea2aa02030e70d635d33c62f5e2db2a1e5e9a001f22db177f"
     }
   ],
   "install_hint": "orca plugin update vocabflow-orca",

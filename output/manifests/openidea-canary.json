@@ -1,18 +1,18 @@
 {
-  "version": "0.2.2",
-  "notes": "Mac 桌面端 5 项底栏与折叠微胶囊、全五端「记错了」改判与固定底部操作栏、Wave A 止痛包与固定每词 5 条双语朗读例句",
-  "pub_date": "2026-12-29T15:09:10Z",
+  "version": "0.3.0",
+  "notes": "v0.3.0 Wave 1 speedup, DeepSeek preset, memory pack, AI story/blitz/FSRS forecast",
+  "pub_date": "2026-12-29T17:29:13Z",
   "target": "openidea",
   "channel": "canary",
   "min_client_version": "0.1.0",
-  "version_code": 2002,
+  "version_code": 3000,
   "unsigned": false,
   "artifacts": [
     {
       "platform": "openidea",
-      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/vocabflow-openidea-0.2.2.tar.gz",
-      "size": 376874,
-      "sha256": "aa8d753cd2254776eb7e7391eeeab67a64bfad4c048488be007866453bf9553b"
+      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/vocabflow-openidea-0.3.0.tar.gz",
+      "size": 379075,
+      "sha256": "c039903c1f8bfb3eb0915b2c731b73a2df27f41ea8efacdb9089b0928eb0a920"
     }
   ],
   "install_hint": "在 OpenIDEA「设置 › 插件 › 插件仓库」粘贴索引地址订阅更新",

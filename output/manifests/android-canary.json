@@ -1,18 +1,18 @@
 {
-  "version": "0.2.2",
-  "notes": "Mac 桌面端 5 项底栏与折叠微胶囊、全五端「记错了」改判与固定底部操作栏、Wave A 止痛包与固定每词 5 条双语朗读例句",
-  "pub_date": "2026-12-29T15:09:10Z",
+  "version": "0.3.0",
+  "notes": "v0.3.0 Wave 1 speedup, DeepSeek preset, memory pack, AI story/blitz/FSRS forecast",
+  "pub_date": "2026-12-29T17:29:13Z",
   "target": "android",
   "channel": "canary",
   "min_client_version": "0.1.0",
-  "version_code": 2002,
+  "version_code": 3000,
   "unsigned": false,
   "artifacts": [
     {
       "platform": "android",
-      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/VocabFlow_0.2.2_android_universal.apk",
-      "size": 22050522,
-      "sha256": "dc22f8b7a0e4b324e55b6f7e8c24bc4c3b4128400d657b1813374e3527d8e1b5"
+      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/VocabFlow_0.3.0_android_universal.apk",
+      "size": 22143282,
+      "sha256": "73ef50aa046c14616f0ea70fbceeccb2c4e14deea70b0a2d3053266312b41ab5"
     }
   ],
   "install_hint": "",
