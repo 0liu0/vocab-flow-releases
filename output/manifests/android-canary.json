@@ -1,18 +1,18 @@
 {
-  "version": "0.2.1",
-  "notes": "修复 macOS 更新公钥缺陷，支持内网/GitHub 双源更新并固化 output/ 四端发版，上线单人每日刷词明细、习惯画像与 MiniMax 批量例句语音",
-  "pub_date": "2026-12-29T10:14:42Z",
+  "version": "0.2.2",
+  "notes": "Mac 桌面端 5 项底栏与折叠微胶囊、全五端「记错了」改判与固定底部操作栏、Wave A 止痛包与固定每词 5 条双语朗读例句",
+  "pub_date": "2026-12-29T15:09:10Z",
   "target": "android",
   "channel": "canary",
   "min_client_version": "0.1.0",
-  "version_code": 2001,
+  "version_code": 2002,
   "unsigned": false,
   "artifacts": [
     {
       "platform": "android",
-      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/VocabFlow_0.2.1_android_universal.apk",
-      "size": 22129834,
-      "sha256": "43c75a764303f94b49b6678c95a5ccd54ed86dd2798f57b4228ed776c3014a47"
+      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/VocabFlow_0.2.2_android_universal.apk",
+      "size": 22050522,
+      "sha256": "dc22f8b7a0e4b324e55b6f7e8c24bc4c3b4128400d657b1813374e3527d8e1b5"
     }
   ],
   "install_hint": "",

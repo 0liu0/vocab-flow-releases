@@ -1,25 +1,25 @@
 {
-  "version": "0.2.1",
-  "notes": "修复 macOS 更新公钥缺陷，支持内网/GitHub 双源更新并固化 output/ 四端发版，上线单人每日刷词明细、习惯画像与 MiniMax 批量例句语音",
-  "pub_date": "2026-12-29T10:14:42Z",
+  "version": "0.2.2",
+  "notes": "Mac 桌面端 5 项底栏与折叠微胶囊、全五端「记错了」改判与固定底部操作栏、Wave A 止痛包与固定每词 5 条双语朗读例句",
+  "pub_date": "2026-12-29T15:09:10Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkQ2OGljbEJvZUdNUERhQi9Ta2pkcGtmL1NlUDRzbjJMZGNSZ3lIcGxmdWlOUklHckdvU2N3TVFoNVBqbkJzeThVbzNHNENZSUZyYjV6VXpFK3RjMnRhc2Fxakt5WEE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTM5MzIxCWZpbGU6Vm9jYWJGbG93LmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMQo3NkZqUEZ0ei9GWlFrd3hNRytpa05sbWtvRnZuMXJqaXNJV01lcGRKcVFvZW9OWG5hSnZpZFBiN3RWekZhQ012NDJsa1VqK0h4ZnN4Vk5vTElhR0JEdz09Cg==",
-      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/VocabFlow_0.2.1_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkQ2OGljbEJvZUljcWRxUDdORU03ZmN4RDJJMUNlc2RjR3hYN0Zqa1hSVjVMM1pCaVRoY3l0V01tN2Joc1g0dG1CVjV0YklLMjBpOTN4cnNwQzVFemVHeUVTU1RJOXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTU3MDAzCWZpbGU6Vm9jYWJGbG93LmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMgpOWnEzMXBMUGc2VTBlUkIzV3dUdUs2ZUVKZFRGcTdZU05RRk1NYnd1U3p5SlBtYW95WWp0SGMrQU5zbWdtbCthdjRiOU5UaGFtMjJMUjZyaWpzdHhDUT09Cg==",
+      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/VocabFlow_0.2.2_aarch64.app.tar.gz"
     }
   },
   "target": "macos",
   "channel": "canary",
   "min_client_version": "0.1.0",
-  "version_code": 2001,
+  "version_code": 2002,
   "unsigned": true,
   "artifacts": [
     {
       "platform": "darwin-aarch64",
-      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/VocabFlow_0.2.1_aarch64.app.tar.gz",
-      "size": 8534182,
-      "sha256": "e436e61727ec9ccd8d5502030bd693847c46dabdb3c7396041d7c39fb821ff8d",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkQ2OGljbEJvZUdNUERhQi9Ta2pkcGtmL1NlUDRzbjJMZGNSZ3lIcGxmdWlOUklHckdvU2N3TVFoNVBqbkJzeThVbzNHNENZSUZyYjV6VXpFK3RjMnRhc2Fxakt5WEE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTM5MzIxCWZpbGU6Vm9jYWJGbG93LmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMQo3NkZqUEZ0ei9GWlFrd3hNRytpa05sbWtvRnZuMXJqaXNJV01lcGRKcVFvZW9OWG5hSnZpZFBiN3RWekZhQ012NDJsa1VqK0h4ZnN4Vk5vTElhR0JEdz09Cg=="
+      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/VocabFlow_0.2.2_aarch64.app.tar.gz",
+      "size": 8533671,
+      "sha256": "a063a5b728c9c4cf5c778975f50c1ce9e4e3a1f014583544a524feaff6c7fedf",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkQ2OGljbEJvZUljcWRxUDdORU03ZmN4RDJJMUNlc2RjR3hYN0Zqa1hSVjVMM1pCaVRoY3l0V01tN2Joc1g0dG1CVjV0YklLMjBpOTN4cnNwQzVFemVHeUVTU1RJOXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTU3MDAzCWZpbGU6Vm9jYWJGbG93LmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMgpOWnEzMXBMUGc2VTBlUkIzV3dUdUs2ZUVKZFRGcTdZU05RRk1NYnd1U3p5SlBtYW95WWp0SGMrQU5zbWdtbCthdjRiOU5UaGFtMjJMUjZyaWpzdHhDUT09Cg=="
     }
   ],
   "install_hint": "",

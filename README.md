@@ -1,11 +1,11 @@
 # VocabFlow Releases
 
-Public distribution repository for VocabFlow four-client signed packages and update manifests.
+Public distribution repository for VocabFlow signed client packages and update manifests.
 
-- Latest version: `v0.2.1` (`canary`, built `2026-12-29T10:14:42Z`)
+- Latest version: `v0.2.2` (`canary`, built `2026-12-29T15:09:10Z`)
 - Packages & checksums: `output/` and `output/SHA256SUMS.txt`
-- Update manifests (GitHub Raw):
-  - macOS: `https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/manifests/macos-canary.json`
-  - Android: `https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/manifests/android-canary.json`
-  - Orca plugin: `https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/manifests/orca-canary.json` & `https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/manifests/orca-catalog.json`
-  - OpenIDEA plugin: `https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/manifests/openidea-canary.json` & `https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/manifests/openidea-index.json`
+- Update manifests: `output/manifests/`
+  - macOS: `output/manifests/macos-canary.json`
+  - Android: `output/manifests/android-canary.json`
+  - Orca plugin: `output/manifests/orca-canary.json` & `output/manifests/orca-catalog.json`
+  - OpenIDEA plugin: `output/manifests/openidea-canary.json` & `output/manifests/openidea-index.json`
