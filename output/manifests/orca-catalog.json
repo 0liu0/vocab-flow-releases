@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "channel": "canary",
+  "updated_at": "2026-12-29T10:14:42Z",
+  "plugins": [
+    {
+      "id": "vocabflow-orca",
+      "plugin_key": "local.vocabflow-orca",
+      "version": "0.2.1",
+      "download_url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/vocabflow-orca-0.2.1.tar.gz",
+      "sha256": "4a5ee127650498845bdcd34e7bdf6041ace6f932f5c5efe2cc00510e91eb7cb2",
+      "entry": {
+        "version": "0.2.0",
+        "commit": "f812dfeaf6de745260342517fa097fe78e3305e7",
+        "contentHash": "71e3458b52d127f16b95bec569de9dcd01eac285e7f465f4bd91893a68268df1",
+        "execution": "trusted-worker",
+        "minimumOrca": "1.4.324",
+        "name": "VocabFlow",
+        "contributes": [
+          {
+            "kind": "panels",
+            "name": "VocabFlow"
+          },
+          {
+            "kind": "events",
+            "name": "agent.status.changed"
+          },
+          {
+            "kind": "events",
+            "name": "workspace.changed"
+          }
+        ],
+        "capabilities": [
+          "storage:own",
+          "secrets:own",
+          "settings:own",
+          "workspace:read",
+          "agent:read",
+          "notifications:show"
+        ]
+      }
+    }
+  ]
+}

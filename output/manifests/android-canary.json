@@ -1,0 +1,20 @@
+{
+  "version": "0.2.1",
+  "notes": "修复 macOS 更新公钥缺陷，支持内网/GitHub 双源更新并固化 output/ 四端发版，上线单人每日刷词明细、习惯画像与 MiniMax 批量例句语音",
+  "pub_date": "2026-12-29T10:14:42Z",
+  "target": "android",
+  "channel": "canary",
+  "min_client_version": "0.1.0",
+  "version_code": 2001,
+  "unsigned": false,
+  "artifacts": [
+    {
+      "platform": "android",
+      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/VocabFlow_0.2.1_android_universal.apk",
+      "size": 22129834,
+      "sha256": "43c75a764303f94b49b6678c95a5ccd54ed86dd2798f57b4228ed776c3014a47"
+    }
+  ],
+  "install_hint": "",
+  "index_url": ""
+}

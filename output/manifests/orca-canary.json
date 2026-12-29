@@ -1,0 +1,20 @@
+{
+  "version": "0.2.1",
+  "notes": "修复 macOS 更新公钥缺陷，支持内网/GitHub 双源更新并固化 output/ 四端发版，上线单人每日刷词明细、习惯画像与 MiniMax 批量例句语音",
+  "pub_date": "2026-12-29T10:14:42Z",
+  "target": "orca",
+  "channel": "canary",
+  "min_client_version": "0.1.0",
+  "version_code": 2001,
+  "unsigned": false,
+  "artifacts": [
+    {
+      "platform": "orca",
+      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/vocabflow-orca-0.2.1.tar.gz",
+      "size": 123447,
+      "sha256": "4a5ee127650498845bdcd34e7bdf6041ace6f932f5c5efe2cc00510e91eb7cb2"
+    }
+  ],
+  "install_hint": "orca plugin update vocabflow-orca",
+  "index_url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/manifests/orca-catalog.json"
+}
