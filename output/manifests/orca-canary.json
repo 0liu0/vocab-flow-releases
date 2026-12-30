@@ -1,18 +1,18 @@
 {
-  "version": "0.4.1",
-  "notes": "v0.4.1: dual DeepSeek+MiniMax AI profiles, hot TTS config/debug/preview, P1 fixes",
-  "pub_date": "2026-12-30T07:40:21Z",
+  "version": "0.4.2",
+  "notes": "v0.4.2: fix four-client intranet updater URLs, Android native manifest fetch/progress/error display, macOS error display, Orca tarball worker entry",
+  "pub_date": "2026-12-30T08:45:03Z",
   "target": "orca",
   "channel": "canary",
   "min_client_version": "0.1.0",
-  "version_code": 4001,
+  "version_code": 4002,
   "unsigned": false,
   "artifacts": [
     {
       "platform": "orca",
-      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/vocabflow-orca-0.4.1.tar.gz",
-      "size": 128406,
-      "sha256": "2007c3c372bd89015dbf47af45c637835f4020028717d9e5a2a43e6415574edc"
+      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/vocabflow-orca-0.4.2.tar.gz",
+      "size": 154684,
+      "sha256": "d05892a0ef67bec7665bdc2807ed9b4a27342b3cdeb0729c4d16c6f21a6fb8bb"
     }
   ],
   "install_hint": "orca plugin update vocabflow-orca",
