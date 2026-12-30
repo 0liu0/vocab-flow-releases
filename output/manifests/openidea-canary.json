@@ -1,18 +1,18 @@
 {
-  "version": "0.4.2",
-  "notes": "v0.4.2: fix four-client intranet updater URLs, Android native manifest fetch/progress/error display, macOS error display, Orca tarball worker entry",
-  "pub_date": "2026-12-30T08:45:03Z",
+  "version": "0.5.0",
+  "notes": "",
+  "pub_date": "2026-12-30T19:07:34Z",
   "target": "openidea",
   "channel": "canary",
   "min_client_version": "0.1.0",
-  "version_code": 4002,
+  "version_code": 5000,
   "unsigned": false,
   "artifacts": [
     {
       "platform": "openidea",
-      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/vocabflow-openidea-0.4.2.tar.gz",
-      "size": 413526,
-      "sha256": "ea88e00755b134634bb663f3c7aa182a925a6edb5090880f8defae564d7852c1"
+      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/vocabflow-openidea-0.5.0.tar.gz",
+      "size": 413513,
+      "sha256": "9ce19019dce53c57c5a2fd887ca0b2b358afe7a47f38c4395a8f6abac6df6b7e"
     }
   ],
   "install_hint": "在 OpenIDEA「设置 › 插件 › 插件仓库」粘贴索引地址订阅更新",

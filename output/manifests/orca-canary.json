@@ -1,18 +1,18 @@
 {
-  "version": "0.4.2",
-  "notes": "v0.4.2: fix four-client intranet updater URLs, Android native manifest fetch/progress/error display, macOS error display, Orca tarball worker entry",
-  "pub_date": "2026-12-30T08:45:03Z",
+  "version": "0.5.0",
+  "notes": "",
+  "pub_date": "2026-12-30T19:07:34Z",
   "target": "orca",
   "channel": "canary",
   "min_client_version": "0.1.0",
-  "version_code": 4002,
+  "version_code": 5000,
   "unsigned": false,
   "artifacts": [
     {
       "platform": "orca",
-      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/vocabflow-orca-0.4.2.tar.gz",
-      "size": 154684,
-      "sha256": "d05892a0ef67bec7665bdc2807ed9b4a27342b3cdeb0729c4d16c6f21a6fb8bb"
+      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/vocabflow-orca-0.5.0.tar.gz",
+      "size": 135054,
+      "sha256": "0cc7a77a0283ecb4dcafeaa35c6379ba5c29883dc83667406029ae774a0487b3"
     }
   ],
   "install_hint": "orca plugin update vocabflow-orca",

@@ -1,18 +1,18 @@
 {
-  "version": "0.4.2",
-  "notes": "v0.4.2: fix four-client intranet updater URLs, Android native manifest fetch/progress/error display, macOS error display, Orca tarball worker entry",
-  "pub_date": "2026-12-30T08:45:03Z",
+  "version": "0.5.0",
+  "notes": "",
+  "pub_date": "2026-12-30T19:07:34Z",
   "target": "android",
   "channel": "stable",
   "min_client_version": "0.1.0",
-  "version_code": 4002,
+  "version_code": 5000,
   "unsigned": false,
   "artifacts": [
     {
       "platform": "android",
-      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/VocabFlow_0.4.2_android_universal.apk",
-      "size": 22227674,
-      "sha256": "d22c90bd804b89b3d84f5d335a1db8d5480e377855e75099b7172973b2f9012d"
+      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/VocabFlow_0.5.0_android_universal.apk",
+      "size": 23140194,
+      "sha256": "6e43f33f1e67a8f8ebd78922da8c95c735a21d6d92f79c3b89601291f454919c"
     }
   ],
   "install_hint": "",
