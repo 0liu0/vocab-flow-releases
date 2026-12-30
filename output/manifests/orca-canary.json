@@ -1,18 +1,18 @@
 {
-  "version": "0.3.1",
-  "notes": "v0.3.1: 修复 Android 登录 CORS/WS Origin 与 macOS CSP，补充登录页 /healthz 连通探测与中文网络错误提示",
-  "pub_date": "2026-12-30T00:48:29Z",
+  "version": "0.4.0",
+  "notes": "VocabFlow v0.4.0: sentence vault & sync, multi-wordbook combo, word-knowledge backfill, lightweight IDE workflow badges",
+  "pub_date": "2026-12-30T04:59:50Z",
   "target": "orca",
   "channel": "canary",
   "min_client_version": "0.1.0",
-  "version_code": 3001,
+  "version_code": 4000,
   "unsigned": false,
   "artifacts": [
     {
       "platform": "orca",
-      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/vocabflow-orca-0.3.1.tar.gz",
-      "size": 126297,
-      "sha256": "6f8d26a656fed8fc409ec4de7811673c6863aaec43ee7da24d17499ea1299af5"
+      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/vocabflow-orca-0.4.0.tar.gz",
+      "size": 128342,
+      "sha256": "cd6bb736b0e195e7402b5dedf78d5dab12f5e37042cadbe0c089d102ffc1999c"
     }
   ],
   "install_hint": "orca plugin update vocabflow-orca",

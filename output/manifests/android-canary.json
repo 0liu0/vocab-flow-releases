@@ -1,18 +1,18 @@
 {
-  "version": "0.3.1",
-  "notes": "v0.3.1: 修复 Android 登录 CORS/WS Origin 与 macOS CSP，补充登录页 /healthz 连通探测与中文网络错误提示",
-  "pub_date": "2026-12-30T00:48:29Z",
+  "version": "0.4.0",
+  "notes": "VocabFlow v0.4.0: sentence vault & sync, multi-wordbook combo, word-knowledge backfill, lightweight IDE workflow badges",
+  "pub_date": "2026-12-30T04:59:50Z",
   "target": "android",
   "channel": "canary",
   "min_client_version": "0.1.0",
-  "version_code": 3001,
+  "version_code": 4000,
   "unsigned": false,
   "artifacts": [
     {
       "platform": "android",
-      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/VocabFlow_0.3.1_android_universal.apk",
-      "size": 22142882,
-      "sha256": "9b89c3e4bb00c3b230e30a9c0af3011815411ddadc42ca9b540dd08dd75eda97"
+      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/VocabFlow_0.4.0_android_universal.apk",
+      "size": 22146266,
+      "sha256": "5e9ebfca3dbc28f7564929377193796a6f2d70316145e9f13569be050c94d910"
     }
   ],
   "install_hint": "",

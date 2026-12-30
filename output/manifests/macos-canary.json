@@ -1,25 +1,25 @@
 {
-  "version": "0.3.1",
-  "notes": "v0.3.1: 修复 Android 登录 CORS/WS Origin 与 macOS CSP，补充登录页 /healthz 连通探测与中文网络错误提示",
-  "pub_date": "2026-12-30T00:48:29Z",
+  "version": "0.4.0",
+  "notes": "VocabFlow v0.4.0: sentence vault & sync, multi-wordbook combo, word-knowledge backfill, lightweight IDE workflow badges",
+  "pub_date": "2026-12-30T04:59:50Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkQ2OGljbEJvZUx3cVpwNzk4REFzZFdJeVE3VE0zcVZnaFQzMlZiaEp1aC91cXdSVFNybUw4YTdjSjF4RzhmdkNEeVFYeU1Zdm5oanJjZk9DMXZSN0M5Tk5xTXdaQVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTkxNzU4CWZpbGU6Vm9jYWJGbG93LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuMQpPSGQ0MVZWVjhxT08zd0dVS1FoeGtWbGtDaTRNK3FlNmRFUDhpU2krUmNxNHIwRzVsdXN0NlN2S3JZV3BOVG5jcURXZStuRCs2Q1U4VnNaVmhXV0JCQT09Cg==",
-      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/VocabFlow_0.3.1_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkQ2OGljbEJvZUwzRktxdnJ3NmZlSVNSaG0xeFVtRVFzaG8xUnZQb2RCTmdCMEQ1M3lNbndqRGFQd0FpMXQ0ckhWSDd2OEJ4NnpJTFJlRStPdGFuazBvMDk5YmV3NmdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA2ODIzCWZpbGU6Vm9jYWJGbG93LmFwcC50YXIuZ3oJdmVyc2lvbjowLjQuMApRUy9ES0kxVnF5ODJzK2JJaDBIa1VJRTBQMmR3cmNlUDNBeHhxOTdEc3h6NVJsczI4ditGbERNcDEwK2gxWGlXTUZxcHZJSUtqMld0VnpheFFnMVpBZz09Cg==",
+      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/VocabFlow_0.4.0_aarch64.app.tar.gz"
     }
   },
   "target": "macos",
   "channel": "canary",
   "min_client_version": "0.1.0",
-  "version_code": 3001,
+  "version_code": 4000,
   "unsigned": true,
   "artifacts": [
     {
       "platform": "darwin-aarch64",
-      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/VocabFlow_0.3.1_aarch64.app.tar.gz",
-      "size": 8600793,
-      "sha256": "8b725e7fbf207b5adc351878244b8d6801ed8e6d68743083825dace24a95ae3e",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkQ2OGljbEJvZUx3cVpwNzk4REFzZFdJeVE3VE0zcVZnaFQzMlZiaEp1aC91cXdSVFNybUw4YTdjSjF4RzhmdkNEeVFYeU1Zdm5oanJjZk9DMXZSN0M5Tk5xTXdaQVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTkxNzU4CWZpbGU6Vm9jYWJGbG93LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuMQpPSGQ0MVZWVjhxT08zd0dVS1FoeGtWbGtDaTRNK3FlNmRFUDhpU2krUmNxNHIwRzVsdXN0NlN2S3JZV3BOVG5jcURXZStuRCs2Q1U4VnNaVmhXV0JCQT09Cg=="
+      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/VocabFlow_0.4.0_aarch64.app.tar.gz",
+      "size": 8605777,
+      "sha256": "acd27519ca7c371b298f0103755d5201e2130bed88e6e4540a797f4f1105fab1",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkQ2OGljbEJvZUwzRktxdnJ3NmZlSVNSaG0xeFVtRVFzaG8xUnZQb2RCTmdCMEQ1M3lNbndqRGFQd0FpMXQ0ckhWSDd2OEJ4NnpJTFJlRStPdGFuazBvMDk5YmV3NmdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA2ODIzCWZpbGU6Vm9jYWJGbG93LmFwcC50YXIuZ3oJdmVyc2lvbjowLjQuMApRUy9ES0kxVnF5ODJzK2JJaDBIa1VJRTBQMmR3cmNlUDNBeHhxOTdEc3h6NVJsczI4ditGbERNcDEwK2gxWGlXTUZxcHZJSUtqMld0VnpheFFnMVpBZz09Cg=="
     }
   ],
   "install_hint": "",

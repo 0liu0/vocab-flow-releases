@@ -1,18 +1,18 @@
 {
-  "version": "0.3.1",
-  "notes": "v0.3.1: 修复 Android 登录 CORS/WS Origin 与 macOS CSP，补充登录页 /healthz 连通探测与中文网络错误提示",
-  "pub_date": "2026-12-30T00:48:29Z",
+  "version": "0.4.0",
+  "notes": "VocabFlow v0.4.0: sentence vault & sync, multi-wordbook combo, word-knowledge backfill, lightweight IDE workflow badges",
+  "pub_date": "2026-12-30T04:59:50Z",
   "target": "openidea",
   "channel": "canary",
   "min_client_version": "0.1.0",
-  "version_code": 3001,
+  "version_code": 4000,
   "unsigned": false,
   "artifacts": [
     {
       "platform": "openidea",
-      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/vocabflow-openidea-0.3.1.tar.gz",
-      "size": 379043,
-      "sha256": "3ef537838b0ca6175dfe686f1348a513abadf54337a6797d7a00623d7fc5b347"
+      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/vocabflow-openidea-0.4.0.tar.gz",
+      "size": 415179,
+      "sha256": "0237b7bbc9b6dc0d0af32f3dadccf8cd8503c323ac1b06f76825f996d633590f"
     }
   ],
   "install_hint": "在 OpenIDEA「设置 › 插件 › 插件仓库」粘贴索引地址订阅更新",
