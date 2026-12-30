@@ -1,18 +1,18 @@
 {
-  "version": "0.4.0",
-  "notes": "VocabFlow v0.4.0: sentence vault & sync, multi-wordbook combo, word-knowledge backfill, lightweight IDE workflow badges",
-  "pub_date": "2026-12-30T04:59:50Z",
+  "version": "0.4.1",
+  "notes": "v0.4.1: dual DeepSeek+MiniMax AI profiles, hot TTS config/debug/preview, P1 fixes",
+  "pub_date": "2026-12-30T07:40:21Z",
   "target": "android",
   "channel": "canary",
   "min_client_version": "0.1.0",
-  "version_code": 4000,
+  "version_code": 4001,
   "unsigned": false,
   "artifacts": [
     {
       "platform": "android",
-      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/VocabFlow_0.4.0_android_universal.apk",
-      "size": 22146266,
-      "sha256": "5e9ebfca3dbc28f7564929377193796a6f2d70316145e9f13569be050c94d910"
+      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/VocabFlow_0.4.1_android_universal.apk",
+      "size": 22145138,
+      "sha256": "92deb2e9eab23525fb702be46b44c4f46a4ab58c540aa322865b67dcee22f13f"
     }
   ],
   "install_hint": "",

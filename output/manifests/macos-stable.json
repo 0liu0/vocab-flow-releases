@@ -1,0 +1,27 @@
+{
+  "version": "0.4.1",
+  "notes": "v0.4.1: dual DeepSeek+MiniMax AI profiles, hot TTS config/debug/preview, P1 fixes",
+  "pub_date": "2026-12-30T07:40:21Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkQ2OGljbEJvZUQzakpzQ1NEcHVKTDZnNnllU1J1Z2NKOG5IeWVzb2RFSU80dDRXNlkzWDE0M2RqZkJxSm5pdHFwdmx3WDJOSmZ0MWQvaG9oU2FmMkF6UlFMbVFGclFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjE2NDcwCWZpbGU6Vm9jYWJGbG93LmFwcC50YXIuZ3oJdmVyc2lvbjowLjQuMQpXU1lad2tCWEdUWGY4cXNXVUUxT2xIRVErRW1STjFOVFRQSnN0RldJQmg1N0ZpRkxNTi9CWEZyeGYvWTVBN1Vvam1UM3h4R2pKRTg2aDAwMThBbmdCZz09Cg==",
+      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/VocabFlow_0.4.1_aarch64.app.tar.gz"
+    }
+  },
+  "target": "macos",
+  "channel": "stable",
+  "min_client_version": "0.1.0",
+  "version_code": 4001,
+  "unsigned": true,
+  "artifacts": [
+    {
+      "platform": "darwin-aarch64",
+      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/VocabFlow_0.4.1_aarch64.app.tar.gz",
+      "size": 8605194,
+      "sha256": "7279c740911f6a4aae14d350b03dfadd67531cd7601df7dafa76a8b21488b94e",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMkQ2OGljbEJvZUQzakpzQ1NEcHVKTDZnNnllU1J1Z2NKOG5IeWVzb2RFSU80dDRXNlkzWDE0M2RqZkJxSm5pdHFwdmx3WDJOSmZ0MWQvaG9oU2FmMkF6UlFMbVFGclFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjE2NDcwCWZpbGU6Vm9jYWJGbG93LmFwcC50YXIuZ3oJdmVyc2lvbjowLjQuMQpXU1lad2tCWEdUWGY4cXNXVUUxT2xIRVErRW1STjFOVFRQSnN0RldJQmg1N0ZpRkxNTi9CWEZyeGYvWTVBN1Vvam1UM3h4R2pKRTg2aDAwMThBbmdCZz09Cg=="
+    }
+  ],
+  "install_hint": "",
+  "index_url": ""
+}

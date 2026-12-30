@@ -2,7 +2,7 @@
 
 Public distribution repository for VocabFlow signed client packages and update manifests.
 
-- Latest version: `v0.4.0` (`canary`, built `2026-12-30T04:59:50Z`)
+- Latest version: `v0.4.1` (`canary`, built `2026-12-30T07:40:21Z`)
 - Packages & checksums: `output/` and `output/SHA256SUMS.txt`
 - Update manifests: `output/manifests/`
   - macOS: `output/manifests/macos-canary.json`
