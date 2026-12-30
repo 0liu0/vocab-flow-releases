@@ -1,18 +1,18 @@
 {
-  "version": "0.3.0",
-  "notes": "v0.3.0 Wave 1 speedup, DeepSeek preset, memory pack, AI story/blitz/FSRS forecast",
-  "pub_date": "2026-12-29T17:29:13Z",
+  "version": "0.3.1",
+  "notes": "v0.3.1: 修复 Android 登录 CORS/WS Origin 与 macOS CSP，补充登录页 /healthz 连通探测与中文网络错误提示",
+  "pub_date": "2026-12-30T00:48:29Z",
   "target": "openidea",
   "channel": "canary",
   "min_client_version": "0.1.0",
-  "version_code": 3000,
+  "version_code": 3001,
   "unsigned": false,
   "artifacts": [
     {
       "platform": "openidea",
-      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/vocabflow-openidea-0.3.0.tar.gz",
-      "size": 379075,
-      "sha256": "c039903c1f8bfb3eb0915b2c731b73a2df27f41ea8efacdb9089b0928eb0a920"
+      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/vocabflow-openidea-0.3.1.tar.gz",
+      "size": 379043,
+      "sha256": "3ef537838b0ca6175dfe686f1348a513abadf54337a6797d7a00623d7fc5b347"
     }
   ],
   "install_hint": "在 OpenIDEA「设置 › 插件 › 插件仓库」粘贴索引地址订阅更新",

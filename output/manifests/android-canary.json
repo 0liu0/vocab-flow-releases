@@ -1,18 +1,18 @@
 {
-  "version": "0.3.0",
-  "notes": "v0.3.0 Wave 1 speedup, DeepSeek preset, memory pack, AI story/blitz/FSRS forecast",
-  "pub_date": "2026-12-29T17:29:13Z",
+  "version": "0.3.1",
+  "notes": "v0.3.1: 修复 Android 登录 CORS/WS Origin 与 macOS CSP，补充登录页 /healthz 连通探测与中文网络错误提示",
+  "pub_date": "2026-12-30T00:48:29Z",
   "target": "android",
   "channel": "canary",
   "min_client_version": "0.1.0",
-  "version_code": 3000,
+  "version_code": 3001,
   "unsigned": false,
   "artifacts": [
     {
       "platform": "android",
-      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/VocabFlow_0.3.0_android_universal.apk",
-      "size": 22143282,
-      "sha256": "73ef50aa046c14616f0ea70fbceeccb2c4e14deea70b0a2d3053266312b41ab5"
+      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/VocabFlow_0.3.1_android_universal.apk",
+      "size": 22142882,
+      "sha256": "9b89c3e4bb00c3b230e30a9c0af3011815411ddadc42ca9b540dd08dd75eda97"
     }
   ],
   "install_hint": "",
