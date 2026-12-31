@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
   "channel": "canary",
-  "updated_at": "2026-12-30T19:07:34Z",
+  "updated_at": "2026-12-31T03:03:11Z",
   "plugins": [
     {
       "id": "vocabflow-orca",
       "plugin_key": "local.vocabflow-orca",
-      "version": "0.5.0",
-      "download_url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/vocabflow-orca-0.5.0.tar.gz",
-      "sha256": "0cc7a77a0283ecb4dcafeaa35c6379ba5c29883dc83667406029ae774a0487b3",
+      "version": "0.5.1",
+      "download_url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/vocabflow-orca-0.5.1.tar.gz",
+      "sha256": "9c457c643032e03c340a4417aa5327d4cce75886de2e2bcf2de094f9268a5837",
       "entry": {
-        "version": "0.5.0",
-        "commit": "8c2719dae64ccbf4c6fb1ddd340a4392431ab2fb",
-        "contentHash": "06e770d36628478f16d9bbc3c4e8aeb18f738a963419e804d1c9b7a6ad97dab5",
+        "version": "0.5.1",
+        "commit": "1e80bdaaaf24c30da008ca96ecfd8f015e1be334",
+        "contentHash": "2f9f50fd300693c20747eedcc922e25a96ce05d4a1f400fb867a296cc58dfa4b",
         "execution": "trusted-worker",
         "minimumOrca": "1.4.324",
         "name": "VocabFlow",
