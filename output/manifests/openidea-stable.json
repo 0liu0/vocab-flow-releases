@@ -1,18 +1,18 @@
 {
-  "version": "0.5.3",
+  "version": "0.5.4",
   "notes": "",
-  "pub_date": "2027-01-01T17:20:33Z",
+  "pub_date": "2027-01-01T19:03:19Z",
   "target": "openidea",
   "channel": "stable",
   "min_client_version": "0.1.0",
-  "version_code": 5003,
+  "version_code": 5004,
   "unsigned": false,
   "artifacts": [
     {
       "platform": "openidea",
-      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/vocabflow-openidea-0.5.3.tar.gz",
-      "size": 443933,
-      "sha256": "dcebacd05249867ebcef3e36de695f93fb795e3c9f12da80c81dfe3cbde81750"
+      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/vocabflow-openidea-0.5.4.tar.gz",
+      "size": 445872,
+      "sha256": "a7def14323ad51ef714818386e7e383a4d1e0c7ff30aa2675f24d4cf5e3fc116"
     }
   ],
   "install_hint": "在 OpenIDEA「设置 › 插件 › 插件仓库」粘贴索引地址订阅更新",
