@@ -1,18 +1,18 @@
 {
-  "version": "0.5.1",
+  "version": "0.5.2",
   "notes": "",
-  "pub_date": "2026-12-31T03:03:11Z",
+  "pub_date": "2027-01-01T13:28:54Z",
   "target": "orca",
   "channel": "canary",
   "min_client_version": "0.1.0",
-  "version_code": 5001,
+  "version_code": 5002,
   "unsigned": false,
   "artifacts": [
     {
       "platform": "orca",
-      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/vocabflow-orca-0.5.1.tar.gz",
-      "size": 136726,
-      "sha256": "9c457c643032e03c340a4417aa5327d4cce75886de2e2bcf2de094f9268a5837"
+      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/vocabflow-orca-0.5.2.tar.gz",
+      "size": 147355,
+      "sha256": "43f5fd4acf2198ff402ceb45a58b40e8f40212c3bbb8f43500c6e178c2a115de"
     }
   ],
   "install_hint": "orca plugin update vocabflow-orca",
