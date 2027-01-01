@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "channel": "canary",
-  "updated_at": "2027-01-01T19:03:19Z",
+  "updated_at": "2027-01-01T19:56:40Z",
   "plugins": [
     {
       "id": "vocabflow.openidea",
       "name": "VocabFlow",
-      "version": "0.5.4",
-      "download_url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/vocabflow-openidea-0.5.4.tar.gz",
-      "sha256": "a7def14323ad51ef714818386e7e383a4d1e0c7ff30aa2675f24d4cf5e3fc116",
-      "pub_date": "2027-01-01T19:03:19Z"
+      "version": "0.5.5",
+      "download_url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/vocabflow-openidea-0.5.5.tar.gz",
+      "sha256": "8d407d40d024b278826e0180bf49c82434d1ffe7a7d5c8840e56cd9328242497",
+      "pub_date": "2027-01-01T19:56:40Z"
     }
   ]
 }

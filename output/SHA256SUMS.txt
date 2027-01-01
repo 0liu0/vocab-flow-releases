@@ -1,11 +1,11 @@
 # VocabFlow Four-Client Release Checksums
-# version: 0.5.4
+# version: 0.5.5
 # channel: canary
-# built_at_utc: 2027-01-01T19:03:19Z
+# built_at_utc: 2027-01-01T19:56:40Z
 # format: <sha256>  <bytes>  <filename>
-61ab6452aca02936d2a22460d668a479ff9afc0098b6c264cf927c27a0b8964d  8842898  VocabFlow_0.5.4_aarch64.app.tar.gz
-77a321b165c58db40bad228f340cd9c2c832dcba9e480ed51b5603726c8f8f25  429  VocabFlow_0.5.4_aarch64.app.tar.gz.sig
-098f5e9fb4b45fb6ad168e3f9bfb262ef423f446ab37249429f497fa0ac035b3  10084058  VocabFlow_0.5.4_aarch64.dmg
-749f89b839680a06182c04b1f7e34a8bb6b59bf6a41615ca37ecde4ea4f623e3  23233570  VocabFlow_0.5.4_android_universal.apk
-a7def14323ad51ef714818386e7e383a4d1e0c7ff30aa2675f24d4cf5e3fc116  445872  vocabflow-openidea-0.5.4.tar.gz
-a574d2d88692eda194766f3671c2894938dd83e91fb82f5be15429db05dc0c40  147878  vocabflow-orca-0.5.4.tar.gz
+a47d458c850ff6603c0982de9e521e6ae628c492763d969cb2704bd7fe0d8dbb  8851199  VocabFlow_0.5.5_aarch64.app.tar.gz
+8a97c8aa73fa6841742e36a4ae14bb89508a3db56ad7ef4ff1635113d9fbfefb  429  VocabFlow_0.5.5_aarch64.app.tar.gz.sig
+e7e54db472790eb0bc62571c96f7d3cfc09669539b767c7fc1137986a147c8ba  10095000  VocabFlow_0.5.5_aarch64.dmg
+3b75dc20a82b8fbe1597e41471da9d98b86c9bb6c6e7511fb4688ce597cace29  23245530  VocabFlow_0.5.5_android_universal.apk
+8d407d40d024b278826e0180bf49c82434d1ffe7a7d5c8840e56cd9328242497  450954  vocabflow-openidea-0.5.5.tar.gz
+21022448690dc7ba888d5d3fee9569f1eaa29fbd341c8b41ec49a74c44018ef7  152722  vocabflow-orca-0.5.5.tar.gz
