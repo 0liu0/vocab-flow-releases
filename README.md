@@ -2,7 +2,7 @@
 
 Public distribution repository for VocabFlow signed client packages and update manifests.
 
-- Latest version: `v0.5.14` (`stable`, built `2027-01-02T14:56:53Z`)
+- Latest version: `v0.5.15` (`stable`, built `2027-01-02T15:37:14Z`)
 - Packages & checksums: `output/` and `output/SHA256SUMS.txt`
 - Update manifests: `output/manifests/`
   - macOS: `output/manifests/macos-stable.json`
