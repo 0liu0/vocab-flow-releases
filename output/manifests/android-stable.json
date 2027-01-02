@@ -1,18 +1,18 @@
 {
-  "version": "0.5.11",
+  "version": "0.5.12",
   "notes": "",
-  "pub_date": "2027-01-02T11:37:05Z",
+  "pub_date": "2027-01-02T13:45:11Z",
   "target": "android",
   "channel": "stable",
   "min_client_version": "0.1.0",
-  "version_code": 5011,
+  "version_code": 5012,
   "unsigned": false,
   "artifacts": [
     {
       "platform": "android",
-      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/VocabFlow_0.5.11_android_universal.apk",
-      "size": 23259714,
-      "sha256": "d35c111b63da3e7b3b1e49023547947773dc0f8f2d7b8195da760c17c589963f"
+      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/VocabFlow_0.5.12_android_universal.apk",
+      "size": 23262906,
+      "sha256": "f92aa567a1aae60ff9da7f3fbaad40d1bcaf62499782b716480ef77fbca9bf44"
     }
   ],
   "install_hint": "",
