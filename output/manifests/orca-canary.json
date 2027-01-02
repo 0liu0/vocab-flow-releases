@@ -1,18 +1,18 @@
 {
-  "version": "0.5.13",
-  "notes": "新增全端统一搜索（柯林斯+小爱中英互译+联想+例句聚合+最近10条云端同步）、Android 任意页面下拉手势搜索、管理台柯林斯手机号验证码续期，以及全站未导入音频自动走小爱 TTS（含中文）",
-  "pub_date": "2027-01-02T14:32:21Z",
+  "version": "0.5.14",
+  "notes": "修复小爱词典音标/例句中文缺失并补全单词形变、多词性释义、考试标签、同反义词与网络释义；修复管理台柯林斯输入框样式与登录凭证 user_id 解析",
+  "pub_date": "2027-01-02T14:56:53Z",
   "target": "orca",
   "channel": "canary",
   "min_client_version": "0.1.0",
-  "version_code": 5013,
+  "version_code": 5014,
   "unsigned": false,
   "artifacts": [
     {
       "platform": "orca",
-      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/vocabflow-orca-0.5.13.tar.gz",
-      "size": 165176,
-      "sha256": "2287e9def17a8fffd9b21649b6ade039bb2b5d4d95ebce9fdd5f60fbac5f0434"
+      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/vocabflow-orca-0.5.14.tar.gz",
+      "size": 166571,
+      "sha256": "550129ab1e60cfe7a6c38ba0ed8eec325df2a9ce0adb68c39fa63f8429ca04dc"
     }
   ],
   "install_hint": "orca plugin update vocabflow-orca",
