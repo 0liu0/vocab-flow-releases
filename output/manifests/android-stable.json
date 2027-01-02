@@ -1,18 +1,18 @@
 {
-  "version": "0.5.8",
-  "notes": "",
-  "pub_date": "2027-01-02T09:02:01Z",
+  "version": "0.5.9",
+  "notes": "backend-go refactor (-40.5% SLOC), 80x-4505x hot-path speedup & FSRS-6 engine bugfixes",
+  "pub_date": "2027-01-02T09:53:34Z",
   "target": "android",
   "channel": "stable",
   "min_client_version": "0.1.0",
-  "version_code": 5008,
+  "version_code": 5009,
   "unsigned": false,
   "artifacts": [
     {
       "platform": "android",
-      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/VocabFlow_0.5.8_android_universal.apk",
-      "size": 23257466,
-      "sha256": "cb1a25dd9b5511e9c513bee25d523ce88b388e1c7752033e02e1c5d94eac2f18"
+      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/VocabFlow_0.5.9_android_universal.apk",
+      "size": 23257394,
+      "sha256": "0b83736cbcc16683f9f163d9a35198ab9d77a928148c7782ec661127ca0b206b"
     }
   ],
   "install_hint": "",

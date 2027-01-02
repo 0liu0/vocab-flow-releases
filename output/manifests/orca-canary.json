@@ -1,18 +1,18 @@
 {
-  "version": "0.5.8",
-  "notes": "",
-  "pub_date": "2027-01-02T09:02:01Z",
+  "version": "0.5.9",
+  "notes": "backend-go refactor (-40.5% SLOC), 80x-4505x hot-path speedup & FSRS-6 engine bugfixes",
+  "pub_date": "2027-01-02T09:53:34Z",
   "target": "orca",
   "channel": "canary",
   "min_client_version": "0.1.0",
-  "version_code": 5008,
+  "version_code": 5009,
   "unsigned": false,
   "artifacts": [
     {
       "platform": "orca",
-      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/vocabflow-orca-0.5.8.tar.gz",
-      "size": 156209,
-      "sha256": "64b72b967ed7aa0de66d55f7c9a182c06a39c01c7bc3cd485d884df57c72360e"
+      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/vocabflow-orca-0.5.9.tar.gz",
+      "size": 156207,
+      "sha256": "789b933b2b8617bd1bab9d90a2266dac4044e6dd6e984217b590fdb787b63c4c"
     }
   ],
   "install_hint": "orca plugin update vocabflow-orca",
