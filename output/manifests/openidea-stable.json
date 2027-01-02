@@ -1,18 +1,18 @@
 {
-  "version": "0.5.12",
-  "notes": "",
-  "pub_date": "2027-01-02T13:45:11Z",
+  "version": "0.5.13",
+  "notes": "新增全端统一搜索（柯林斯+小爱中英互译+联想+例句聚合+最近10条云端同步）、Android 任意页面下拉手势搜索、管理台柯林斯手机号验证码续期，以及全站未导入音频自动走小爱 TTS（含中文）",
+  "pub_date": "2027-01-02T14:32:21Z",
   "target": "openidea",
   "channel": "stable",
   "min_client_version": "0.1.0",
-  "version_code": 5012,
+  "version_code": 5013,
   "unsigned": false,
   "artifacts": [
     {
       "platform": "openidea",
-      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/vocabflow-openidea-0.5.12.tar.gz",
-      "size": 456906,
-      "sha256": "32cefe91f958ca4fe9fb06bc21abd4b5ebae0195766c206c5c522990b0e4cc09"
+      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/vocabflow-openidea-0.5.13.tar.gz",
+      "size": 461270,
+      "sha256": "7d9cda29eb117f7b0a445caddbc12b0ea4c4923e1d0b0cb1101513d62318e2c9"
     }
   ],
   "install_hint": "在 OpenIDEA「设置 › 插件 › 插件仓库」粘贴索引地址订阅更新",

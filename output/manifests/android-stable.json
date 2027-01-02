@@ -1,18 +1,18 @@
 {
-  "version": "0.5.12",
-  "notes": "",
-  "pub_date": "2027-01-02T13:45:11Z",
+  "version": "0.5.13",
+  "notes": "新增全端统一搜索（柯林斯+小爱中英互译+联想+例句聚合+最近10条云端同步）、Android 任意页面下拉手势搜索、管理台柯林斯手机号验证码续期，以及全站未导入音频自动走小爱 TTS（含中文）",
+  "pub_date": "2027-01-02T14:32:21Z",
   "target": "android",
   "channel": "stable",
   "min_client_version": "0.1.0",
-  "version_code": 5012,
+  "version_code": 5013,
   "unsigned": false,
   "artifacts": [
     {
       "platform": "android",
-      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/VocabFlow_0.5.12_android_universal.apk",
-      "size": 23262906,
-      "sha256": "f92aa567a1aae60ff9da7f3fbaad40d1bcaf62499782b716480ef77fbca9bf44"
+      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/VocabFlow_0.5.13_android_universal.apk",
+      "size": 23270226,
+      "sha256": "1203f7df395acb00f6b24c374db8b8dfe07fc2c85f607464a2fd4517a22d2ff2"
     }
   ],
   "install_hint": "",
