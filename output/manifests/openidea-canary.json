@@ -1,18 +1,18 @@
 {
-  "version": "0.5.9",
-  "notes": "backend-go refactor (-40.5% SLOC), 80x-4505x hot-path speedup & FSRS-6 engine bugfixes",
-  "pub_date": "2027-01-02T09:53:34Z",
+  "version": "0.5.10",
+  "notes": "",
+  "pub_date": "2027-01-02T10:44:48Z",
   "target": "openidea",
   "channel": "canary",
   "min_client_version": "0.1.0",
-  "version_code": 5009,
+  "version_code": 5010,
   "unsigned": false,
   "artifacts": [
     {
       "platform": "openidea",
-      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/vocabflow-openidea-0.5.9.tar.gz",
-      "size": 454477,
-      "sha256": "65872b7242ad6a3e8b827d85f82da76c28547ffe46520b7e447dead7f230d49d"
+      "url": "https://raw.githubusercontent.com/0liu0/vocab-flow-releases/main/output/vocabflow-openidea-0.5.10.tar.gz",
+      "size": 454480,
+      "sha256": "da56953bb672f817d2f7176099685c4d0e7936f78d8d50b88fe0c54584870e54"
     }
   ],
   "install_hint": "在 OpenIDEA「设置 › 插件 › 插件仓库」粘贴索引地址订阅更新",
